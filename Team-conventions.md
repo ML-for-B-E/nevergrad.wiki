@@ -10,9 +10,9 @@
 
   - **P0**: Check that the code isn’t more complex than it needs to be.
 
-  - **P0**:: Are there other parts of the code that should have been changed as well ?
+  - **P0**: Are there other parts of the code that should have been changed as well ?
 
-  - **P1**:: If the PR changes how users build, test, interact with, or release code, check to see that it also updates associated documentation, including READMEs.
+  - **P1**: If the PR changes how users build, test, interact with, or release code, check to see that it also updates associated documentation, including READMEs.
 
   - **P1**: Is this code consistent with the rest of the project's code ?
 
