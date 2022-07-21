@@ -16,7 +16,7 @@ python -m nevergrad.benchmark irrigation
 ```
 Also use 
 ```
-python -m nevergrad.benchmark rice_irrigation --output=outputs/2/ --num_workers=4 --plot
+python -m nevergrad.benchmark rice_irrigation --output=outputs/2/rice_irrigation.csv --num_workers=4 --plot
 ```
 * `--plot` to output plots
 * `--output=_` to generate outputs in a specific folder
