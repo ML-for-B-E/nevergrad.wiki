@@ -14,3 +14,10 @@ pip install -r requirements/bench.txt
 pip install -e .
 python -m nevergrad.benchmark irrigation
 ```
+Also use 
+```
+python -m nevergrad.benchmark rice_irrigation --output=outputs/2/ --num_workers=4 --plot
+```
+* `--plot` to output plots
+* `--output=_` to generate outputs in a specific folder
+* `--num_workers=_` to parallelize the job on multiple cores
