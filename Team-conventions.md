@@ -2,8 +2,6 @@
 
 - Read all the code in the PR and understand what it does.
 
-- Let 
-
 - Non-exhaustive things to look for in a PR (**P0** = very important, **P1** = important, **P2** = nice to have):
 
   - **P0**:
